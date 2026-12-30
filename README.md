@@ -36,7 +36,7 @@ operations run on.
 | Project | What it is | Stack |
 | --- | --- | --- |
 | **Nexus** *(main project · private, active)* | Integrated telecom operations platform: operational CRM, searchable wiki with role-based access, network visibility and internal automation | Next.js · React · TypeScript · Python · PostgreSQL · Docker |
-| **[SGP Migration Automator](https://github.com/Vituali/extensao-migracao)** *(public · completed)* | Chrome extension that automated customer migration between SGP servers: multi-point data collection, ONU deauth/provisioning, cross-validation by login/CPF and real-time completion monitoring. Built for, and used throughout, a real overnight migration operation | React · TypeScript · Vite · Chrome MV3 |
+| **[SGP Migration Automator](https://github.com/Vituali/sgp-migration-automator)** *(public · completed)* | Chrome extension that migrated **~12,000 customers** between SGP servers during a company-wide migration: multi-point data collection, ONU deauth/provisioning, cross-validation by login/CPF and real-time monitoring. Cut migration time by ~60% (6–10 → 2–4 min per customer) and let a planned 4-person operation run with 2. Full case study at [moonflare.com.br](https://moonflare.com.br) | React · TypeScript · Vite · Chrome MV3 |
 | **Browser & workflow automation** *(private)* | Chrome MV3 extensions that cut manual work in support and administrative processes, with human oversight | TypeScript · React · Vite |
 | **Intelligent production line supervisor** *(academic · graded 10/10)* | Mechatronics final project (TCC): simulated automated production line with six stations, real-time OEE/availability/quality monitoring and fault injection | React · TypeScript · Vite · Chart.js |
 
@@ -63,6 +63,6 @@ represent everything I build. The overview above stays high-level on purpose.
 
 ⚙️ **Build · Integrate · Automate · Improve**
 
-[github.com/Vituali](https://github.com/Vituali) · [linkedin.com/in/victorhen](https://linkedin.com/in/victorhen)
+[moonflare.com.br](https://moonflare.com.br) · [contato@moonflare.com.br](mailto:contato@moonflare.com.br) · [linkedin.com/in/victorhen](https://linkedin.com/in/victorhen)
 
 </div>
