@@ -1,3 +1,9 @@
+<div align="right">
+
+🇺🇸 **English** · 🇧🇷 [Português](README.pt-BR.md)
+
+</div>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
