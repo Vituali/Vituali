@@ -35,11 +35,10 @@ operations run on.
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **Nexus** *(private, active)* | Integrated telecom operations platform: operational CRM, searchable wiki with role-based access, network visibility and internal automation | Next.js · React · TypeScript · Python · PostgreSQL · Docker |
+| **Nexus** *(main project · private, active)* | Integrated telecom operations platform: operational CRM, searchable wiki with role-based access, network visibility and internal automation | Next.js · React · TypeScript · Python · PostgreSQL · Docker |
+| **[SGP Migration Automator](https://github.com/Vituali/extensao-migracao)** *(public · completed)* | Chrome extension that automated customer migration between SGP servers: multi-point data collection, ONU deauth/provisioning, cross-validation by login/CPF and real-time completion monitoring. Built for, and used throughout, a real overnight migration operation | React · TypeScript · Vite · Chrome MV3 |
 | **Browser & workflow automation** *(private)* | Chrome MV3 extensions that cut manual work in support and administrative processes, with human oversight | TypeScript · React · Vite |
-| **Intelligent production line supervisor** *(academic)* | Simulated automated production line with six stations, real-time OEE/availability/quality monitoring and fault injection | React · TypeScript · Vite · Chart.js |
-| **[AIClip](https://github.com/Vituali/AIClip)** *(public)* | Desktop utility that bundles project files into a clean, structured output for code review and AI-assisted debugging | Electron · JavaScript · Node.js |
-| **[Helio](https://github.com/Vituali/rpg-helio)** *(public)* | Multiplayer virtual tabletop for tabletop RPG sessions | TypeScript |
+| **Intelligent production line supervisor** *(academic · graded 10/10)* | Mechatronics final project (TCC): simulated automated production line with six stations, real-time OEE/availability/quality monitoring and fault injection | React · TypeScript · Vite · Chart.js |
 
 Most of my current work is private or internal, so public activity does not
 represent everything I build. The overview above stays high-level on purpose.
