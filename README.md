@@ -1,5 +1,3 @@
-<p align="right">🇺🇸 **English** · 🇧🇷 [Português](README.pt-BR.md)</p>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="cards/header-en-dark.svg"><img alt="VITUALI — IT Solutions Analyst at ATI Internet" src="cards/header-en-light.svg" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="cards/about-en-dark.svg"><img alt="About as a git log" src="cards/about-en-light.svg" width="100%"></picture>

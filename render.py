@@ -215,13 +215,10 @@ def footer(t, lang):
     return svg(W, H, "".join(b), CFG["footer"]["command"])
 
 def readme(lang):
-    other = "pt" if lang == "en" else "en"
-    flag = ("🇺🇸 **English** · 🇧🇷 [Português](README.pt-BR.md)" if lang == "en"
-            else "🇺🇸 [English](README.md) · 🇧🇷 **Português**")
     def pic(name, alt, width):
         return (f'<picture><source media="(prefers-color-scheme: dark)" srcset="cards/{name}-{lang}-dark.svg">'
                 f'<img alt="{alt}" src="cards/{name}-{lang}-light.svg" width="{width}"></picture>')
-    lines = [f'<p align="right">{flag}</p>', "",
+    lines = [
              pic("header", "VITUALI — " + CFG["role"][lang], "100%"), "",
              pic("about", "About as a git log", "100%"), "",
              pic("stack", "Stack", "100%"), "",
