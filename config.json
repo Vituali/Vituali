@@ -1,0 +1,176 @@
+{
+  "about": [
+    {
+      "date": {
+        "en": "today · 2026",
+        "pt": "hoje · 2026"
+      },
+      "head": true,
+      "text": {
+        "en": "feat(nexus): building ATI's integrated operations platform",
+        "pt": "feat(nexus): plataforma integrada de operações da ATI"
+      }
+    },
+    {
+      "date": {
+        "en": "Oct 2026",
+        "pt": "out 2026"
+      },
+      "text": {
+        "en": "promoted: technical support -> IT Solutions Analyst",
+        "pt": "promoção: suporte técnico -> Analista de Soluções de TI"
+      }
+    },
+    {
+      "date": {
+        "en": "2026",
+        "pt": "2026"
+      },
+      "text": {
+        "en": "shipped SGP Migration Automator: ~12k customers, team of 4 planned, ran with 2",
+        "pt": "entregue SGP Migration Automator: ~12 mil clientes, equipe de 4, rodou com 2"
+      }
+    },
+    {
+      "date": {
+        "en": "2026",
+        "pt": "2026"
+      },
+      "text": {
+        "en": "mechatronics final project graded 10/10: OEE simulation",
+        "pt": "TCC de Mecatrônica nota 10/10: simulação de OEE"
+      }
+    }
+  ],
+  "aboutTitle": {
+    "en": "git log --graph --oneline",
+    "pt": "git log --graph --oneline"
+  },
+  "footer": {
+    "command": "git push origin main",
+    "done": {
+      "en": "Everything up-to-date",
+      "pt": "Everything up-to-date"
+    }
+  },
+  "headerName": "VITUALI",
+  "links": [
+    {
+      "glyph": "in",
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/victorhen"
+    },
+    {
+      "glyph": "ig",
+      "label": "Instagram",
+      "url": "https://instagram.com/coelho_vt"
+    },
+    {
+      "glyph": ".br",
+      "label": "moonflare.com.br",
+      "url": "https://moonflare.com.br"
+    },
+    {
+      "glyph": "@",
+      "label": "contato@moonflare.com.br",
+      "url": "mailto:contato@moonflare.com.br"
+    }
+  ],
+  "location": {
+    "en": "Teresópolis, RJ, Brazil",
+    "pt": "Teresópolis, RJ, Brasil"
+  },
+  "projects": [
+    {
+      "desc": {
+        "en": "Chrome extension that migrated ~12k telecom customers between SGP servers",
+        "pt": "Extensão Chrome que migrou ~12 mil clientes de telecom entre servidores SGP"
+      },
+      "language": "TypeScript",
+      "name": "sgp-migration-automator",
+      "tags": [
+        "chrome-extension",
+        "automation",
+        "telecom"
+      ],
+      "url": "https://github.com/Vituali/sgp-migration-automator"
+    },
+    {
+      "desc": {
+        "en": "Support ecosystem: MV3 extension + admin panel for customer-service workflows",
+        "pt": "Ecossistema do suporte: extensão MV3 + painel admin para fluxos de atendimento"
+      },
+      "language": "TypeScript",
+      "name": "ati",
+      "tags": [
+        "chrome-extension",
+        "firebase",
+        "telecom"
+      ],
+      "url": "https://github.com/Vituali/ati"
+    },
+    {
+      "desc": {
+        "en": "Mechatronics final project graded 10/10: discrete-event OEE simulation",
+        "pt": "TCC de Mecatrônica nota 10/10: simulação de OEE por eventos discretos"
+      },
+      "language": "TypeScript",
+      "name": "intelligent-production-line-supervisor",
+      "tags": [
+        "simulation",
+        "oee",
+        "predictive-maintenance"
+      ],
+      "url": "https://github.com/Vituali/intelligent-production-line-supervisor"
+    },
+    {
+      "desc": {
+        "en": "Multiplayer virtual tabletop for tabletop RPG sessions",
+        "pt": "Mesa virtual multiplayer para sessões de RPG de mesa"
+      },
+      "language": "TypeScript",
+      "name": "helio-vtt",
+      "tags": [
+        "multiplayer",
+        "virtual-tabletop",
+        "rpg"
+      ],
+      "url": "https://github.com/Vituali/helio-vtt"
+    }
+  ],
+  "projectsTitle": {
+    "en": "selected work",
+    "pt": "projetos em destaque"
+  },
+  "role": {
+    "en": "IT Solutions Analyst at ATI Internet",
+    "pt": "Analista de Soluções de TI na ATI Internet"
+  },
+  "stack": [
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Python",
+    "PostgreSQL",
+    "Docker",
+    "Vite",
+    "Tailwind CSS",
+    "Chrome MV3",
+    "Firebase",
+    "Git",
+    "Linux",
+    "Zod",
+    "Chart.js",
+    "Zustand"
+  ],
+  "stackTitle": {
+    "en": "stack",
+    "pt": "stack"
+  },
+  "tagline": {
+    "en": "building software for real-world telecom operations",
+    "pt": "construindo software para operações reais de telecom"
+  },
+  "username": "Vituali"
+}

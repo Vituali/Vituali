@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="88" viewBox="0 0 300 88" role="img" aria-label="contato@moonflare.com.br"><title>contato@moonflare.com.br</title><style>
+.sq{transform-box:fill-box;transform-origin:center;animation:pop 12s ease-in-out infinite;animation-fill-mode:backwards}
+.fd{animation:fade 12s ease-in-out infinite;animation-fill-mode:backwards}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}4%{opacity:1;transform:scale(1)}90%{opacity:1;transform:scale(1)}97%,100%{opacity:0;transform:scale(.2)}}
+@keyframes fade{0%{opacity:0}5%{opacity:1}90%{opacity:1}97%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.sq,.fd{animation:none}}
+text{font-family:'JetBrains Mono','DejaVu Sans Mono','Noto Sans Mono',monospace}
+</style><rect x="1" y="1" width="298" height="86" rx="18" fill="#120A1F" stroke="#2E1A4D" stroke-width="2"/><rect class="sq" style="animation-delay:0.66s" x="24.0" y="26.0" width="36" height="36" rx="9" fill="#8B5CF6"/><text class="fd" style="animation-delay:0.81s" x="42" y="52" font-size="20" font-weight="700" fill="#F5F0FF" text-anchor="middle">@</text><text class="fd" style="animation-delay:0.91s" x="76" y="53" font-size="14" font-weight="700" fill="#F5F0FF" text-anchor="start">contato@moonflare.com.br</text></svg>
